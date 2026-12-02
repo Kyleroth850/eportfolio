@@ -51,6 +51,17 @@ a:focus-visible,
 	overflow: hidden;
 	background: #FAF7F0;
 }
+ #wrapper {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.page {
+  max-width: 900px;
+  margin: 0 auto;
+  text-align: center;
+  padding: 20px;
+}
 
 .container {
 	width: 960px;
